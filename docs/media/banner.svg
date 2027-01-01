@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="SungDevX — VRChat Toolkit"><title>SungDevX — VRChat Toolkit</title>
+<rect width="1200" height="300" rx="22" fill="#091628"/><g transform="translate(425 0) scale(0.68 1)" fill="none" stroke-width="1.6"><path d="M470 345 C780 -280 980 520 1240 -200" stroke="#a9f574" opacity="0.12"/>
+<path d="M483 345 C786 -266 983 509 1247 -191" stroke="#52e4dc" opacity="0.14"/>
+<path d="M496 345 C792 -252 986 498 1254 -182" stroke="#52e4dc" opacity="0.15"/>
+<path d="M509 345 C798 -238 989 487 1261 -173" stroke="#52e4dc" opacity="0.16"/>
+<path d="M522 345 C804 -224 992 476 1268 -164" stroke="#52e4dc" opacity="0.18"/>
+<path d="M535 345 C810 -210 995 465 1275 -155" stroke="#52e4dc" opacity="0.20"/>
+<path d="M548 345 C816 -196 998 454 1282 -146" stroke="#a9f574" opacity="0.21"/>
+<path d="M561 345 C822 -182 1001 443 1289 -137" stroke="#52e4dc" opacity="0.22"/>
+<path d="M574 345 C828 -168 1004 432 1296 -128" stroke="#52e4dc" opacity="0.24"/>
+<path d="M587 345 C834 -154 1007 421 1303 -119" stroke="#52e4dc" opacity="0.26"/>
+<path d="M600 345 C840 -140 1010 410 1310 -110" stroke="#52e4dc" opacity="0.27"/>
+<path d="M613 345 C846 -126 1013 399 1317 -101" stroke="#52e4dc" opacity="0.28"/>
+<path d="M626 345 C852 -112 1016 388 1324 -92" stroke="#a9f574" opacity="0.30"/>
+<path d="M639 345 C858 -98 1019 377 1331 -83" stroke="#52e4dc" opacity="0.32"/>
+<path d="M652 345 C864 -84 1022 366 1338 -74" stroke="#52e4dc" opacity="0.33"/>
+<path d="M665 345 C870 -70 1025 355 1345 -65" stroke="#52e4dc" opacity="0.34"/>
+<path d="M678 345 C876 -56 1028 344 1352 -56" stroke="#52e4dc" opacity="0.36"/>
+<path d="M691 345 C882 -42 1031 333 1359 -47" stroke="#52e4dc" opacity="0.38"/>
+<path d="M704 345 C888 -28 1034 322 1366 -38" stroke="#a9f574" opacity="0.39"/>
+<path d="M717 345 C894 -14 1037 311 1373 -29" stroke="#52e4dc" opacity="0.40"/>
+<path d="M730 345 C900 0 1040 300 1380 -20" stroke="#52e4dc" opacity="0.42"/>
+<path d="M743 345 C906 14 1043 289 1387 -11" stroke="#52e4dc" opacity="0.43"/>
+<path d="M756 345 C912 28 1046 278 1394 -2" stroke="#52e4dc" opacity="0.45"/>
+<path d="M769 345 C918 42 1049 267 1401 7" stroke="#52e4dc" opacity="0.46"/>
+<path d="M782 345 C924 56 1052 256 1408 16" stroke="#a9f574" opacity="0.48"/>
+<path d="M795 345 C930 70 1055 245 1415 25" stroke="#52e4dc" opacity="0.49"/>
+<path d="M808 345 C936 84 1058 234 1422 34" stroke="#52e4dc" opacity="0.51"/>
+<path d="M821 345 C942 98 1061 223 1429 43" stroke="#52e4dc" opacity="0.52"/>
+<path d="M834 345 C948 112 1064 212 1436 52" stroke="#52e4dc" opacity="0.54"/>
+<path d="M847 345 C954 126 1067 201 1443 61" stroke="#52e4dc" opacity="0.55"/>
+<path d="M860 345 C960 140 1070 190 1450 70" stroke="#a9f574" opacity="0.57"/>
+<path d="M873 345 C966 154 1073 179 1457 79" stroke="#52e4dc" opacity="0.58"/>
+<path d="M886 345 C972 168 1076 168 1464 88" stroke="#52e4dc" opacity="0.60"/>
+<path d="M899 345 C978 182 1079 157 1471 97" stroke="#52e4dc" opacity="0.61"/>
+<path d="M912 345 C984 196 1082 146 1478 106" stroke="#52e4dc" opacity="0.63"/></g>
+<g transform="translate(58 71) scale(1.55)"><path fill="#52e4dc" d="M26 9H94L79 29H30L20 42H0Z"/><path fill="#efffff" d="M0 42L20 29L96 54L76 67Z"/><path fill="#a9f574" d="M96 54L70 87H2L17 67H66L76 54Z"/></g>
+<g font-family="Arial, sans-serif"><text x="246" y="112" fill="#52e4dc" font-size="25" font-weight="700" letter-spacing="3">SungDevX</text>
+<text x="242" y="181" font-size="64" font-weight="700" fill="#f5fbff">VRChat Toolkit</text>
+<text x="246" y="228" font-size="23" fill="#b4cce1">Unity Editor  /  Project Cleaner</text></g>
+</svg>
