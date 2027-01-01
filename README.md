@@ -1,4 +1,4 @@
-# Sung VRChat Toolkit
+![SungDevX — VRChat Toolkit](docs/media/banner.svg)
 
 **Sung Project Cleaner 1.0.0** · Unity Editor · [MIT](LICENSE)
 
@@ -7,6 +7,8 @@
 ## Español
 
 Encuentra archivos grandes y duplicados, revisa dependencias y audita la escena activa en Unity. Los análisis son de solo lectura. Para retirar un recurso debes confirmar la operación después de crear una copia verificada.
+
+**Sin Unity** · [Demo interactiva](docs/demo.html). Descarga el HTML con **Download raw file** y ábrelo en tu navegador. Cambia el último dígito de C para comprobar cómo se agrupan los textos. Funciona sin conexión.
 
 ### Tu primera prueba sin usar un mundo real
 
@@ -22,6 +24,8 @@ Encuentra archivos grandes y duplicados, revisa dependencias y audita la escena 
 ## English
 
 Find large files and exact duplicates, inspect dependencies and audit the active Unity scene. Scans are read-only. Removing an asset requires a verified backup and individual confirmation.
+
+**Without Unity** · [Interactive demo in Spanish](docs/demo.html). Select **Download raw file** and open the HTML locally. Change C to SUN1 to match all three texts. No internet connection is needed.
 
 ### Try it in an empty project
 
