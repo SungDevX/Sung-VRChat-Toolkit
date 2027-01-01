@@ -36,7 +36,7 @@ namespace SungToolkit.Editor
             EditorGUILayout.EndScrollView();
         }
 
-        private static bool Protected(string path)
+        internal static bool Protected(string path)
         {
             var p = path.ToLowerInvariant();
             return p.Contains("/resources/") || p.Contains("/streamingassets/") ||
@@ -50,7 +50,7 @@ namespace SungToolkit.Editor
                 !string.IsNullOrEmpty(AssetDatabase.GetImplicitAssetBundleName(path));
         }
 
-        private static bool Reviewable(string path)
+        internal static bool Reviewable(string path)
         {
             var type = AssetDatabase.GetMainAssetTypeAtPath(path);
             return type != null && (typeof(Texture).IsAssignableFrom(type) ||
