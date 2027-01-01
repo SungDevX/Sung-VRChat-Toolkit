@@ -1,6 +1,6 @@
 # Sung Project Cleaner 1.0.0
 
-Copia toda la carpeta `Assets/SungToolkit/Editor` en una copia de tu proyecto. Abre **Tools > Sung Toolkit > Project Cleaner**. No requiere el SDK de VRChat. Guarda escenas y recursos antes de empezar y conserva un respaldo externo del proyecto.
+Importa los seis scripts del paquete [SungProjectCleaner-1.0.0.unitypackage](https://github.com/SungDevX/Sung-VRChat-Toolkit/releases/download/v1.0.0/SungProjectCleaner-1.0.0.unitypackage) desde **Assets > Import Package > Custom Package**. Como alternativa, copia toda la carpeta `Assets/SungToolkit/Editor` en una copia de tu proyecto. Abre **Tools > Sung Toolkit > Project Cleaner**. No requiere el SDK de VRChat. Guarda escenas y recursos antes de empezar y conserva un respaldo externo del proyecto.
 
 ## Cambios desde la alfa
 
@@ -29,4 +29,19 @@ Unity.exe -batchmode -nographics -quit -projectPath "<proyecto>" -executeMethod 
 
 Busca `CLEANER PASS` y código de salida 0. La prueba crea recursos sintéticos, usa la papelera y deja copias de prueba. No la ejecutes en proyectos de producción.
 
-Pendiente de validación manual en una copia de un mundo real con SDK y Udon: diálogos y cancelación, archivos inaccesibles, proyectos grandes y compilación para Quest. No se garantiza que todas las referencias se detecten.
+## Validación con VRChat
+
+En una copia desechable del mundo instala ambos archivos de Tests en la misma carpeta Editor y crea el marcador anterior. Define la variable de entorno `SUNG_TEST_SCENE` con la ruta de una escena guardada relativa al proyecto. Por defecto se usa `Assets/Scenes/VRCDefaultWorldScene.unity`. Ejecuta el comando anterior con `-executeMethod WorldCheck.Run` y añade `-buildTarget Win64` o `-buildTarget Android`. Comprueba el registro de auditoría antes y durante la prueba y busca `WORLD PASS`. Se comparan los hashes de las dependencias bajo Assets y sus metadatos. Solo se retira un PNG generado para la prueba.
+
+Entorno de referencia en Windows con Unity 2022.3.22f1, VRChat SDK Worlds 3.10.5 y UdonSharp. Aproximadamente 517 MB en Assets y 21 componentes UdonBehaviour en la escena. Duraciones de la prueba completa sin la importación inicial del proyecto.
+
+| Destino del editor | Archivos comprobados con sus .meta | Tiempo |
+| --- | ---: | ---: |
+| Windows x64 | 305 | 14,9 s |
+| Android | 305 | 11,2 s |
+
+Ambas ejecuciones finalizaron con código 0. La escena de prueba tenía un script ausente, detectado también en la auditoría inicial de Android. El archivo de escena coincidió con el original. No se validaron los diálogos interactivos, la cancelación, archivos inaccesibles ni el rendimiento en proyectos de varios GB. Estas pruebas de editor no cubren la ejecución en el cliente de VRChat ni en un visor Quest.
+
+SHA-256 del paquete de Unity
+
+`37a05bd85202749911e667d5910f47a7db536b7d54f1eac50a479da873fbe20c`
