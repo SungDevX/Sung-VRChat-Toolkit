@@ -32,8 +32,11 @@ namespace SungToolkit.Editor
         {
             GUILayout.Space(12);
             EditorGUILayout.LabelField("SUNG PROJECT CLEANER", EditorStyles.boldLabel);
-            EditorGUILayout.LabelField("0.1.0 Alpha | Read-only / Solo lectura");
-            EditorGUILayout.HelpBox("Scans file sizes only. No files are deleted or modified. / No elimina ni modifica archivos.", MessageType.Info);
+            EditorGUILayout.LabelField("1.0.0 | Storage scan / Análisis de espacio");
+            EditorGUILayout.HelpBox("Storage scan is read-only. / El análisis de espacio es de solo lectura.", MessageType.Info);
+            if (GUILayout.Button("Duplicates / Duplicados")) DuplicateScannerWindow.Open();
+            if (GUILayout.Button("Dependencies / Dependencias")) DependencyAnalyzerWindow.Open();
+            if (GUILayout.Button("Backup, review and restore / Copias, revisión y restauración")) CleanupWindow.Open();
             if (GUILayout.Button("Scan project / Escanear proyecto", GUILayout.Height(32)))
                 Scan();
             EditorGUILayout.LabelField(status);
